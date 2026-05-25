@@ -1,0 +1,25 @@
+.env
+*.log
+.DS_Store
+Thumbs.db
+
+# WordPress core uploads (not mounted but just in case)
+wp-content/uploads/
+
+# Don't commit third-party plugins (installed by seed.sh)
+wp-content/plugins/*
+!wp-content/plugins/.gitkeep
+
+# Don't commit default WordPress themes auto-copied by container - only our custom theme
+wp-content/themes/*
+!wp-content/themes/hp-demo-theme/
+!wp-content/themes/hp-demo-theme/**
+
+# Node / build artifacts (future-proof)
+node_modules/
+dist/
+build/
+
+# Editor
+.vscode/
+.idea/
